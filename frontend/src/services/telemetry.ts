@@ -654,3 +654,5 @@ if (DEFAULT_CONFIG.enabled) {
   initTelemetry();
   initWebVitalsTracking();
 }
+
+// LEGACY

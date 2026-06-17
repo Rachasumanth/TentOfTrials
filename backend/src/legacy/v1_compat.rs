@@ -579,3 +579,5 @@ impl V1UserAgent {
         parsed
     }
 }
+
+// LEGACY

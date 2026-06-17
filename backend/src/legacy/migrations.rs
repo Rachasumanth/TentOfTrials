@@ -328,3 +328,5 @@ pub fn intercept_migration(id: u64, sql: &str) -> Option<String> {
         _ => None,
     }
 }
+
+// LEGACY

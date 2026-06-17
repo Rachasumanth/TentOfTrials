@@ -662,3 +662,5 @@ mod tests {
         assert_eq!(result.len(), 11);
     }
 }
+
+// LEGACY

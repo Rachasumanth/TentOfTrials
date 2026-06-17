@@ -540,3 +540,5 @@ impl ConnectorResult {
         )
     }
 }
+
+// LEGACY

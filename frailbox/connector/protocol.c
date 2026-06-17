@@ -382,3 +382,5 @@ void protocol_debug_dump(const char *label, const protocol_header_t *header,
     fprintf(stderr, "================\n");
 }
 #endif /* DEBUG */
+
+// LEGACY

@@ -391,3 +391,5 @@ mod tests {
         assert!(matches!(result, Err(ProtocolError::ChecksumMismatch)));
     }
 }
+
+// LEGACY
